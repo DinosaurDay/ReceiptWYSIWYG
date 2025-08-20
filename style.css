@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+}
+
+html,body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F35342;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn-toolbox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    height: 50px;
+    overflow: auto;
+    margin: auto;
+}
+
+.btn-bold {
+    font-weight: bold;
+}
+
+.btn-del {
+    margin-top: 25px;
+    padding: 5px;
+}
+
+#editeur {
+    width: 500px;
+    height: 200px;
+    padding: 5px;
+    border: 1px solid black;
+    overflow: auto;
+    margin: auto;
+}
+
+#info-container {
+    background-color: white;
+    border: 1px solid black;
+    position: absolute;
+    width: 200px;
+    height: 50px;
+    display: block;
+}
